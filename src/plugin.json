@@ -1,0 +1,15 @@
+{
+  "id": "novelhi",
+  "name": "NovelHi",
+  "author": "Alex",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "description": "Plugin for reading light novels from novelhi.com",
+  "lang": "en",
+  "baseUrl": "https://novelhi.com",
+  "supportsLatest": true,
+  "iconUrl": "https://novelhi.com/favicon.ico",
+  "hasFilters": true,
+  "hasCloudFlareSupport": false,
+  "isNsfw": false
+}
